@@ -1,0 +1,1 @@
+This wiki accompanies the Ehrenfest Model Simulation. See the project [README](../README.md) for a quick overview.
