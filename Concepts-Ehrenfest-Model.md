@@ -14,7 +14,7 @@ Write the state at time $i$ as $X_i = x$. Then
 At the boundaries, the chain only has one valid neighbor (e.g., from 0 you can only go to 1).
 
 ## Stationary distribution
-- The stationary (long-run) distribution is $Bin(N, \frac{1}{2})$:
+- The stationary (long-run) distribution is $Bin(N, 1/2)$:
   - $E[X] = N/2,\quad Var[X] = N/4$
 
 ## Behavior
