@@ -19,7 +19,7 @@ A desktop GUI to explore the Ehrenfest model of diffusion  built with CustomTkin
 - A discrete-time Markov chain on states $0\dots N$, where $X_i$ is the number of balls in Box A at step $i$.
 - At each step, a ball is chosen uniformly at random and moved to the other box, so
   - $p_{up} = (N − X_i)/N$
-  - $p_{down} = X_i/N$.
+  - $p_{down} = X_i/N$
 - Stationary distribution is $Bin(N, 1/2)$, with mean $N/2$.
 
 See: [[Concepts-Ehrenfest-Model]] for math background.
