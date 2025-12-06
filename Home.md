@@ -20,6 +20,6 @@ A desktop GUI to explore the Ehrenfest model of diffusion  built with CustomTkin
 - At each step, a ball is chosen uniformly at random and moved to the other box, so
   - $p_{up} = (N − X_i)/N$
   - $p_{down} = X_i/N$.
-- Stationary distribution is $\mathbb{B}(N, \frac{1}{2})$, with mean $N/2$.
+- Stationary distribution is $Bin(N, 1/2)$, with mean $N/2$.
 
 See: [[Concepts-Ehrenfest-Model]] for math background.
