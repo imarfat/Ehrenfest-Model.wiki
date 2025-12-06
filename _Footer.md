@@ -1,1 +1,1 @@
-This wiki accompanies the Ehrenfest Model Simulation. See the project [README](../README.md) for a quick overview.
+This wiki accompanies the Ehrenfest Model Simulation. See the project [README](https://github.com/imarfat/Ehrenfest-Model/blob/main/README.md) for a quick overview.
