@@ -11,7 +11,6 @@ A desktop GUI to explore the Ehrenfest model of diffusion  built with CustomTkin
 - Architecture: [[Architecture]]
 - Modules API: [[Modules]]
 - Troubleshooting: [[Troubleshooting]]
-- FAQ: [[FAQ]]
 - Contributing: [[Contributing]]
 - Roadmap: [[Roadmap]]
 - Release Notes: [[Release-Notes]]
