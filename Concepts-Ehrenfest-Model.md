@@ -11,7 +11,7 @@ Write the state at time $i$ as $X_i = x$. Then
 - $p_{up} = P(X_{i+1} = x+1 | X_i = x) = (N − x)/N$
 - $p_{down} = P(X_{i+1} = x−1 | X_i = x) = x/N$
 
-At the boundaries, the chain only has the valid neighbor (e.g., from 0 you can only go to 1).
+At the boundaries, the chain only has one valid neighbor (e.g., from 0 you can only go to 1).
 
 ## Stationary distribution
 - The stationary (long-run) distribution is $Bin(N, \frac{1}{2})$:
