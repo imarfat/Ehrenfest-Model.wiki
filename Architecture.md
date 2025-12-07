@@ -24,4 +24,5 @@ This app is a small, modular GUI that separates the simulation core from the vis
 ## Performance knobs
 - Animation disabled automatically for `N > 200`.
 - Max supported `N` in UI is 10,000.
+- Max supported timelapse iterations is 1,000,000.
 - Plot dynamically scales x-ticks and y-limits for readability.
