@@ -5,6 +5,5 @@
 - [[Architecture]]
 - [[Modules]]
 - [[Troubleshooting]]
-- [[Contributing]]
 - [[Roadmap]]
 - [[Release-Notes]]
