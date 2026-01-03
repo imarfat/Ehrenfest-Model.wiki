@@ -9,6 +9,7 @@
   - Speed (non-animated): Delay (ms) between steps when not animating ball transfers.
 - Animate ball transfers (N ≤ 200): When enabled and `N ≤ 200`, shows single-ball motion between boxes. For larger N, it disables automatically.
 - Timelapse: Run many iterations off-screen in a background thread and plot the condensed result.
+- Translate: Toggles the UI language between English and Croatian.
 
 ## Panels
 - Balls Panel (left): grid layout of balls in Box A and Box B. With animation, balls travel above the boxes and drop into the destination box.
