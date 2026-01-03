@@ -2,7 +2,7 @@
 
 A desktop GUI to explore the Ehrenfest model of diffusion  built with CustomTkinter and Matplotlib.
 
-<img width="710" height="440" alt="Ehrenfest GUI" src="https://github.com/user-attachments/assets/8553e6f4-ad88-432a-94e2-4c816162974e" />
+<img width="710" height="440" alt="Ehrenfest GUI" src="https://github.com/user-attachments/assets/8ae4d277-2c84-480b-b2cf-443966aafd8f" />
 
 ## Quick Links
 - Getting Started: [[Getting-Started]]
